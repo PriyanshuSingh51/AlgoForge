@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AlgoForge</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+<h2>AlgoForge</h2>
+
+<div class="menu">
+<p>Dashboard</p>
+<p>Problem Tracker</p>
+<p>Achievements</p>
+<p>Timeline</p>
+</div>
+
+<div class="streak">
+🔥 Streak: <span id="streak">0</span> days
+</div>
+
+</div>
+
+
+<div class="main">
+
+<h1>DSA Progress Tracker</h1>
+
+
+<div class="stats">
+
+<div class="card">
+<h3>Total Solved</h3>
+<p id="total">0</p>
+</div>
+
+<div class="card easy">
+<h3>Easy</h3>
+<p id="easy">0</p>
+</div>
+
+<div class="card medium">
+<h3>Medium</h3>
+<p id="medium">0</p>
+</div>
+
+<div class="card hard">
+<h3>Hard</h3>
+<p id="hard">0</p>
+</div>
+
+</div>
+
+
+
+<div class="add-problem">
+
+<input id="problemName" placeholder="Problem name">
+
+<select id="difficulty">
+<option>Easy</option>
+<option>Medium</option>
+<option>Hard</option>
+</select>
+
+<button onclick="addProblem()">Add Problem</button>
+
+</div>
+
+
+
+<div class="tracker">
+
+<h2>Problems</h2>
+<ul id="problemList"></ul>
+
+</div>
+
+
+
+<div class="timeline">
+
+<h2>Activity Timeline</h2>
+<ul id="activityList"></ul>
+
+</div>
+
+
+
+<div class="achievements">
+
+<h2>Achievements</h2>
+<ul id="achievementList"></ul>
+
+</div>
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
